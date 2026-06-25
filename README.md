@@ -12,6 +12,7 @@ GitHub ist eine Plattform, auf der Entwickler ihren Code speichern, teilen und g
 2. Änderungen vornehmen
 3. Commit erstellen
 4. Pull Request öffnen
+5. Review abwarten und mergen
 
 ## Mitmachen
 
